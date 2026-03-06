@@ -1,0 +1,56 @@
+table{
+  width: 100%;
+  height: 100vh;}
+
+h2{font-size:xx-large;}
+
+td{
+  width:5%;
+  height: 8vh;
+  text-align: center;
+  font-size: large;}
+
+div{
+  text-align: left;}
+
+.elemento:hover{ 
+  transform: translateY(-20px);
+  box-shadow:0px 8px 70px #000000;
+  transition: 0.3s ease;
+}
+
+.elemento{border: solid;}
+
+.NaoMetal{background-color: #9acd32;}
+
+.GasesNobres{background-color: #4a89c3;}
+
+.MetaisAlcalinos{background-color: #f0ba47;}
+
+.MetaisAlcalinos_Terrsos{background-color: #fcd666;}
+
+.Semimetais{background-color:#37c9ba;}
+
+.Halogenios{background-color: #92dce5;}
+
+.OutrosMetais{background-color: #A5C6D4;}
+
+.Metaistransicao{background-color:#f2b0b7;}
+
+.lantanideos{background-color: #92dce5;}
+
+.Actinidios{background-color: #e8bfde ;}
+
+.legenda{
+  font-weight: bold;
+  display: inline-block;
+  vertical-align: middle;
+  transform: translateY(-20px);
+}
+
+
+.quadrado{
+  transform: translateY(-20px);
+  height: 20px;
+  width: 20px;
+}
